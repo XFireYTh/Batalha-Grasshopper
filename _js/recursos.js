@@ -1,6 +1,6 @@
 // Dark Mode
 
-const drkm = document.getElementById('darkmode');7
+const drkm = document.getElementById('darkmode');
 
 if (localStorage.getItem('escuro') === 'active') {
     document.body.classList.add('drk');
