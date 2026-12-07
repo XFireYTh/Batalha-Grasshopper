@@ -120,6 +120,10 @@ ba.addEventListener('click', () => {
     draw.value = ponto.empate;
     }
 
+	// [!info] To change it
+	// To change the Easter Egg function, we can use a object array that contains the points, title and message
+
+
     //Easter Eggs
     if (points <= -600) {
 	alert('Conquista: Que Azar!, Mas continue tentando.');
